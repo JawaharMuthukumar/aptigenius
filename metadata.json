@@ -1,0 +1,7 @@
+{
+  "name": "AptiGenius - Professional Aptitude Tester",
+  "description": "An AI-powered, adaptive aptitude testing platform featuring secure exam delivery, automated anti-cheating mechanisms, dynamic question generation, and professional certificate issuance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
